@@ -1,0 +1,102 @@
+
+/* --- ESTILO GLOBAL DEL COMPONENTE --- */
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
+  background: radial-gradient(circle at top, #350c35 0%, #040714 60%, #000000 100%);
+  font-family: 'Montserrat', sans-serif;
+  color: #fff;
+}
+
+/* Contenedor */
+.wrapper {
+  width: 100%;
+  max-width: 380px;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+/* Caja */
+#formContent {
+  background: rgba(10, 20, 40, 0.7);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(0, 120, 255, 0.3);
+  
+  text-align: center;
+}
+
+/* Icono */
+#icon {
+  width: 90px;
+  margin-top: 10px;
+  border-radius: 50%;
+  filter: drop-shadow(0 0 8px #3aa0ff);
+  border: 2px solid rgba(80, 150, 255, 0.5);
+}
+
+/* Inputs */
+input[type=text], input[type=password] {
+  width: 85%;
+  padding: 12px;
+  margin: 12px 0;
+
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(80, 140, 255, 0.4);
+  border-radius: 8px;
+  color: #bcd3ff;
+  font-size: 14px;
+
+  outline: none;
+  transition: 0.25s ease;
+}
+
+input[type=text]:focus,
+input[type=password]:focus {
+  border-color: #5aa8ff;
+  box-shadow: 0 0 10px #5aa8ff;
+  color: #ffffff;
+}
+
+/* Botón */
+input[type=submit] {
+  width: 85%;
+  padding: 12px;
+  margin-top: 18px;
+
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #3aa0ff, #6f73ff);
+  color: white;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+input[type=submit]:hover {
+  box-shadow: 0 0 15px #477aff;
+  transform: translateY(-2px);
+}
+
+/* Footer */
+#formFooter a {
+  font-size: 13px;
+  color: #8fbaff;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+#formFooter a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 6px #6fa7ff;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

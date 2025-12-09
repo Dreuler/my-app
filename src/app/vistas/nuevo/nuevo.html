@@ -1,0 +1,60 @@
+<div class="catalogo-container">
+
+  <small class="title">Catálogo de Víveres</small>
+
+
+
+<app-carrito></app-carrito>
+
+
+  <div class="buscador">
+    <input 
+      type="text"
+      placeholder="Buscar productos..."
+      [(ngModel)]="searchTerm"
+    >
+  </div>
+
+  
+  <div class="productos-grid">
+
+    <div 
+      class="producto-card"
+      *ngFor="let item of productos | filter:searchTerm"
+    >
+
+      <!-- Imagen -->
+      <img 
+        [src]="item.imagenUrl || item.imageUrl" 
+        class="producto-imagen"
+        alt="imagen del producto"
+      >
+
+      <!-- Nombre -->
+      <h3 class="producto-nombre">{{ item.nombre }}</h3>
+ <!-- Categorias-->
+  <p>Categorias:<b>{{item.Categorias}}</b></p>
+      <!-- Descripción -->
+      <p class="producto-desc">{{ item.descripcion }}</p>
+
+      <!-- Precio -->
+      <p class="producto-precio">$ {{ item.precio | number : '1.2-2' }}</p>
+
+      <!-- Botón agregar -->
+      <button class="btn-agregar" (click)="agregarAlCarrito(item)">
+         Agregar al carrito
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+
+
+ 
+
+

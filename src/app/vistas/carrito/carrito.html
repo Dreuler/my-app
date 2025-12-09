@@ -1,0 +1,25 @@
+<div class="carrito-container">
+  <h2 class="carrito-title">🛒 Mi Carrito</h2>
+
+  <div *ngIf="items.length === 0" class="carrito-vacio">
+    <p>Si no compras sos gay</p>
+  </div>
+
+  <div *ngFor="let item of items; let i = index" class="item-carrito">
+    
+    
+
+    <div class="item-info">
+      <h3>{{ item.nombre }}</h3>
+      <p class="precio">$ {{ item.precio | number : '1.2-2' }}</p>
+    </div>
+
+    <button class="btn-eliminar" (click)="eliminar(item.id)">✖</button>
+  </div>
+  
+  <div *ngIf="items.length > 0" class="total-container">
+    <p>Total: <strong>$ {{ total | number : '1.2-2' }}</strong></p>
+
+    <button class="btn-comprar" (click)="comprar()">Proceder al Pago</button>
+  </div>
+</div>

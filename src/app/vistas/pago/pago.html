@@ -1,0 +1,30 @@
+<div class="pago-container">
+  <h2>Formulario de Pago</h2>
+
+  <form class="form-pago">
+
+    <label>Nombre completo</label>
+    <input 
+      type="text" 
+      [(ngModel)]="nombre" 
+      name="nombre"
+    >
+
+    <label>Número de tarjeta</label>
+    <input 
+      type="text" 
+      [(ngModel)]="tarjeta" 
+      name="tarjeta"
+    >
+
+    <label>Dirección</label>
+    <input 
+      type="text" 
+      [(ngModel)]="direccion" 
+      name="direccion"
+    >
+
+    <button type="button" (click)="pagar()">Pagar Ahora</button>
+
+  </form>
+</div>

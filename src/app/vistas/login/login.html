@@ -1,0 +1,160 @@
+<style>
+body {
+  margin: 0;
+  height: 200vh;
+  font-family:  sans-serif;
+
+  background-image: url("https://i.pinimg.com/736x/04/cf/b9/04cfb96b6797726fe435600faafd2250.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;    
+  align-items: center;        
+
+  position: center;
+}
+
+
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);  
+  
+}
+
+/* MARCO DE INICIO  */
+.wrapper {
+  width: 100%;
+  max-width: 380px;
+  position: relative;
+  z-index: 2;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+/* FORM CONTENT  */
+#formContent {
+  background: rgba(20, 30, 60, 0.75);
+  border-radius: 16px;
+  padding: 35px 25px;
+  box-shadow: 0 0 25px rgba(70, 120, 255, 0.4);
+  text-align: center;
+}
+
+/* ---- ICON ---- */
+#icon {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid rgba(90, 130, 255, 0.8);
+  box-shadow: 0 0 20px rgba(90, 130, 255, 0.7);
+  margin-bottom: 10px;
+}
+
+/* ---- TITLE ---- */
+h3 {
+  margin-bottom: 15px;
+  color: #e3ecff;
+  text-shadow: 0 0 12px #527cff;
+  font-weight: 600;
+}
+
+/* ---- INPUTS ---- */
+input[type=text] {
+  width: 85%;
+  padding: 12px;
+  margin: 12px 0;
+
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(100, 150, 255, 0.5);
+  border-radius: 8px;
+
+  color: #25c783;
+  transition: 0.25s ease;
+}
+
+input[type=text]:focus {
+  border-color: #6fa7ff;
+  box-shadow: 0 0 12px #6fa7ff;
+  color: rgb(219, 225, 231);
+}
+
+/* ---- SMALL ---- */
+small {
+  display: block;
+  margin-top: -5px;
+  margin-bottom: 8px;
+  font-size: 12px;
+  color: #b5caff;
+}
+
+/* ---- BUTTON ---- */
+input[type=submit] {
+  width: 85%;
+  padding: 12px;
+  margin-top: 18px;
+
+  background: linear-gradient(135deg, #033d74, #6f73ff);
+  border: none;
+  border-radius: 8px;
+
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+input[type=submit]:hover {
+  box-shadow: 0 0 15px #477aff;
+  transform: translateY(-2px);
+}
+
+/* ---- FOOTER ---- */
+#formFooter a {
+  font-size: 13px;
+  color: #b9cdff;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+#formFooter a:hover {
+  color: rgb(57, 20, 105);
+  text-shadow: 0 0 6px #6fa7ff;
+}
+
+/* ---- ANIMATION ---- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(30px); }
+}
+</style>
+
+
+<div class="wrapper">
+  <div id="formContent">
+
+    <div class="fadeIn first">
+      <img src="https://i.pinimg.com/736x/da/64/20/da642057b9d9b458b4b29361c23faa29.jpg" id="icon" alt="User Icon" />
+    </div>
+
+    <form>
+      <h3>Iniciar sesión</h3>
+
+      <input type="text" id="login" placeholder="login">
+
+      <small>Ingrese su contraseña mi rey</small>
+
+      <input type="text" id="password" placeholder="password">
+
+      <input type="submit" value="LOG IN">
+    </form>
+
+    <div id="formFooter">
+      <a href="#">Forgot Password?</a>
+    </div>
+
+  </div>
+</div>
